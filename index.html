@@ -2532,7 +2532,7 @@
   <article class="pjcard rv">
     <div class="pth"><div class="pgrid" aria-hidden="true"></div><span style="position:relative;z-index:1;" aria-hidden="true">${p.e}</span></div>
     <div class="pbody"><h3>${p.t}</h3><p>${p.d}</p><div class="tags">${p.tags.map((t) => `<span class="tag">${t}</span>`).join("")}</div>
-    <a href="${p.wip ? "#" : p.gh}" ${p.wip ? `onclick="event.preventDefault(); showWipModal();"` : `target="_blank" rel="noopener"`} class="btn btn-ghost" style="padding:8px 18px;font-size:.74rem;">
+    <a href="${p.wip ? "#" : (p.link || p.gh)}" ${p.wip ? `onclick="event.preventDefault(); showWipModal();"` : `target="_blank" rel="noopener"`} class="btn btn-ghost" style="padding:8px 18px;font-size:.74rem;">
     <i class="${p.link ? "fa-solid fa-arrow-up-right-from-square" : "fa-brands fa-github"}"></i>${p.link ? "Visit Live Site" : "GitHub"}
     </a></div>
   </article>`,
